@@ -1,27 +1,27 @@
 class Localci < Formula
   desc "localci command line tool"
   homepage "https://github.com/nesolva/localci"
-  version "0.2.1"
+  version "0.2.2"
 
   on_macos do
     on_arm do
-      url "https://github.com/nesolva/localci/releases/download/v0.2.1/localci_0.2.1_darwin_arm64.tar.gz"
-      sha256 "397e9cdd35a6701a8ba4d80836fec1667d6bcfcc54c3af114cb5d6217b63b1ce"
+      url "https://github.com/nesolva/localci/releases/download/v0.2.2/localci_0.2.2_darwin_arm64.tar.gz"
+      sha256 "e37e922717d1c30b3a97e7fe1069f82fc26d9d1583b63fa29f7db4ed3195eb3e"
     end
     on_intel do
-      url "https://github.com/nesolva/localci/releases/download/v0.2.1/localci_0.2.1_darwin_amd64.tar.gz"
-      sha256 "6103ed2c8ffdf9db4c4104b41d71ff531eb253ff9ddfe69d57c8ffd1eb010152"
+      url "https://github.com/nesolva/localci/releases/download/v0.2.2/localci_0.2.2_darwin_amd64.tar.gz"
+      sha256 "22221415f73b543514f873322be9ab836cbd18aa41ebec7f8599b7804335dbd1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nesolva/localci/releases/download/v0.2.1/localci_0.2.1_linux_arm64.tar.gz"
-      sha256 "19d15841b3b26a59155d291ef95b814baf24b604d67264956a78f5e064b48705"
+      url "https://github.com/nesolva/localci/releases/download/v0.2.2/localci_0.2.2_linux_arm64.tar.gz"
+      sha256 "0c0c4ede3926a034e90c253b4ee3648b239a7815bd7b47e1ed2cae017e84e07a"
     end
     on_intel do
-      url "https://github.com/nesolva/localci/releases/download/v0.2.1/localci_0.2.1_linux_amd64.tar.gz"
-      sha256 "b3931fe1e7445b2a82d3c9094775827875033118798c53228a358fe8fa13710e"
+      url "https://github.com/nesolva/localci/releases/download/v0.2.2/localci_0.2.2_linux_amd64.tar.gz"
+      sha256 "9f811b6d6cc9784910ee4ffc23391141b48b11021e1b59a77b895edb877d294e"
     end
   end
 
